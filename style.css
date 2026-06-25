@@ -1,0 +1,225 @@
+:root {
+    --purple-light: #e2a9a9;
+    --purple: #5f4a91;
+    --purple-dark: #26104d;
+    --pink: #334e8a;
+    --bg: #ddd8ec;
+    --footer-bg: #e9d5ff;
+    --text: rgb(24, 24, 24);
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header {
+    min-height : 100vh;
+    background: linear-gradient(135deg, var(--purple-light), var(--pink));
+    color: rgb(230, 205, 221);
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+header h1 {
+    font-size: clamp( 3rem, 10vw, 6rem);
+    margin: 0;
+    line-height: 1;
+}
+header p {
+    font-size: 1.05rem;
+    margin: 6px 0;
+    opacity: 0.95;
+}
+
+header {
+    position: relative;
+}
+
+.bg-text {
+    position: absolute;
+    font-size: clamp(5rem, 18vw, 12rem);
+    color: rgba(255,255,255,0.1);
+    font-weight: 700;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    max-width: 700px;
+    margin: auto;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: var(--purple);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 1.05rem;
+    margin: 8px 0;
+}
+
+.photos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.photo {
+    width: 90%;
+    max-width: 635px;
+    height: auto;
+    background: linear-gradient(135deg, #fdf4ff, #f3e8ff);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(104, 67, 190, 0.5);
+    display: block;
+    justify-content: center;
+    align-items: center;
+    color: var(--purple);
+    font-weight: 600;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.photo:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.25);
+}
+
+.message {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.1);
+    padding: 40px 30px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 10px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1.5px solid #e2d4f5;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--purple);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
+}
+
+.message-box {
+    background: #faf5ff;
+    border-left: 4px solid var(--purple-light);
+    padding: 14px 18px;
+    margin-top: 15px;
+    border-radius: 10px;
+    text-align: left;
+    opacity: 0;
+    transform: translateY(8px);
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.message-box h4 {
+    margin: 0 0 4px;
+    color: var(--purple-dark);
+}
+
+.message-box p {
+    margin: 0;
+}
+
+.message-box small {
+    color: #999;
+    font-size: 0.8rem;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--footer-bg);
+    color: var(--purple-dark);
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 50px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+    
+}
+.birthday-text{
+    font-family: 'Dancing Script',cursive;
+    font-size: clamp(1.3rem,4vw,2rem);
+    margin-top: 15px;
+}
